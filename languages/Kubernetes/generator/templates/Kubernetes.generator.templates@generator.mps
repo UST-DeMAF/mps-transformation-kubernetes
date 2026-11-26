@@ -5546,9 +5546,13 @@
     <node concept="VmU4M" id="4loFNnErp4v" role="VmU7O">
       <property role="TrG5h" value="BaseType" />
     </node>
+    <node concept="VmU4M" id="2N0quqSvsD4" role="VmU7O">
+      <property role="TrG5h" value="Platform" />
+      <ref role="3hVscs" node="4loFNnErp4v" resolve="BaseType" />
+    </node>
     <node concept="VmU4M" id="4loFNnErp4w" role="VmU7O">
       <property role="TrG5h" value="ContainerPlatform" />
-      <ref role="3hVscs" node="4loFNnErp4v" resolve="BaseType" />
+      <ref role="3hVscs" node="2N0quqSvsD4" resolve="Platform" />
     </node>
     <node concept="VmU4M" id="4loFNnErp4x" role="VmU7O">
       <property role="TrG5h" value="KubernetesCluster" />
